@@ -2,4 +2,4 @@
 
 asdf install
 bundle install
-npm install
+npm install --prefix tools

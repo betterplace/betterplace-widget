@@ -16,7 +16,7 @@ class CompileSrc
     production? and return
 
     # Compile riot
-    system('node_modules/.bin/riot', 'src/', 'compile/riot-tags.js', in: File::NULL) or
+    system('tools/node_modules/.bin/riot', 'src/', 'compile/riot-tags.js', in: File::NULL) or
       raise 'riot compile failed (did you run bin/setup?)'
 
     # Merge js files
