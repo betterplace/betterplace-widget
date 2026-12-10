@@ -16,7 +16,8 @@ class CompileSrc
     production? and return
 
     # Compile riot
-    `npx -p riot@3 riot src/ compile/riot-tags.js`
+    system('node_modules/.bin/riot', 'src/', 'compile/riot-tags.js', in: File::NULL) or
+      raise 'riot compile failed (did you run bin/setup?)'
 
     # Merge js files
     js_files = %w[

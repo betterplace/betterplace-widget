@@ -1,3 +1,4 @@
 .sass-cache
 public/stylesheets/betterplace-widget.css.map
 .bundle
+node_modules
