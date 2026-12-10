@@ -1,0 +1,10 @@
+{
+  "name": "betterplace-widget",
+  "private": true,
+  "scripts": {
+    "build": "riot src/ compile/riot-tags.js"
+  },
+  "devDependencies": {
+    "riot": "^3.13.2"
+  }
+}
